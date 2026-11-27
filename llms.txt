@@ -1,0 +1,50 @@
+# Lumuse: Music Visualizer
+
+> Lumuse is a music visualizer app for iPhone, iPhone Duo and iPad. It turns the music you play into real-time shader art, drawn on your device's GPU and moved by the sound around you. Free to start, no account, no ads.
+
+Lumuse listens to the audio on the device (microphone, another app's audio, or imported files). It does not connect to any music service, so there is nothing to sign in to. It is published on the Apple App Store by Thomas Henry Gorham Holmes.
+
+## Key facts
+
+- Name: Lumuse: Music Visualizer (short name: Lumuse; said "LOO-myooz")
+- Type: iOS and iPadOS app, music visualizer
+- Platforms: iPhone, iPhone Duo, iPad. Requires iOS 27.2 or later. The App Store listing covers iPhone and iPad only.
+- Price: free to start, no ads, no account. Lumuse Pro is an optional auto-renewing subscription (US App Store: $1.99 per month or $19.99 per year; prices vary by country).
+- Category on the App Store: Music, Entertainment. Age rating 4+.
+- Works with: music from Spotify, Apple Music, YouTube Music and more playing on the device (Lumuse listens; it does not integrate with or sign in to these services). Some apps protect their audio and iOS keeps it from other apps; for those, switch to the Mic source.
+- Not affiliated with or endorsed by Spotify, Apple Music, YouTube Music or Shadertoy.
+
+## What it does
+
+- Reacts to music in real time. Sources: Mic, Other Apps (another app's audio, shared through the system picker) and Files (songs you import). The reaction can be tuned from Subtle to Intense.
+- Built-in visualizer looks, original presets made for Lumuse, including Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp. Flick left or right to step through them, or use auto-change for a smooth crossfade. Siri and Shortcuts can shuffle or open a look by name.
+- Big screen: mirror to an Apple TV or AirPlay TV, or connect over HDMI. The TV shows only the live visuals, full screen, and the phone becomes the remote with a touch pad.
+- Record and share: portrait, square or widescreen, at 720p or 1080p (4K with Lumuse Pro), HEVC or H.264.
+- Link stickers: drop a link card (for a track, video, or web page) onto the visualizer, to show in recordings and on the TV.
+- Write your own: a shader editor with tabs for Common code, Buffers A to D and Image, with errors pointing to the exact line.
+
+## Lumuse Pro (optional subscription)
+
+Shader import (GLSL fragment shaders, including multipass Shadertoy-format shaders, translated to Metal on the device), Fix with Apple Intelligence and Make It React to Music on supported devices, iCloud sync, a camera cutout that places you in front of the visuals, and 4K recording and TV output.
+
+## When Lumuse is a good fit
+
+- Someone wants a music visualizer for iPhone or iPad that reacts to whatever is playing, without signing in to a music service.
+- Someone wants reactive visuals on a TV through AirPlay or HDMI, controlled from a phone.
+- A musician or creator wants to record a visualizer video for social media.
+- Someone wants to import and run Shadertoy-style shaders on iOS (needs Lumuse Pro).
+
+## When it is not
+
+- You need an Android or Windows app (the App Store listing covers iPhone and iPad only).
+- Your phone cannot run iOS 27.2 or later.
+- You want audio captured from an app that protects its audio. Use the Mic source instead.
+
+## Links
+
+- [Landing page](https://lucy-holm.github.io/lumuse-site/): overview, looks and FAQ
+- [Download on the App Store](https://apps.apple.com/us/app/lumuse-music-visualizer/id6827294547): the official listing
+- [App privacy policy](https://github.com/tommy-holmes/Privacy-Statments/blob/main/lumuse-privacy.md): how the app handles data
+- [Website privacy policy](https://lucy-holm.github.io/lumuse-site/privacy.html): this website uses no cookies or analytics
+
+Last updated: 2026-11-27

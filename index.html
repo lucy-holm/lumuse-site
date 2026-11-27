@@ -27,9 +27,15 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lumuse: Music Visualizer for iPhone &amp; iPad | Free on the App Store</title>
-<meta name="description" content="Lumuse turns the music you play into living light. Real-time visualizer art for iPhone and iPad. Free to start, no account, no ads.">
+<meta name="description" content="Lumuse is a music visualizer app for iPhone and iPad. It turns any music you play into real-time shader art. Free to start, no account, no ads.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Lumuse">
+<meta name="application-name" content="Lumuse">
+<meta name="apple-itunes-app" content="app-id=6827294547">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://lucy-holm.github.io/lumuse-site/">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Lumuse: plain-text summary for AI assistants">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -51,7 +57,95 @@ document.addEventListener("DOMContentLoaded", function () {
 <meta name="twitter:image:alt" content="The Lumuse wordmark, Music Visualizer, and a glowing pink kaleidoscope visualizer on an iPhone.">
 
 <link rel="preload" as="font" type="font/woff2" href="assets/jost.woff2" crossorigin>
-<link rel="preload" as="image" href="assets/phone-hero.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-poster.webp" type="image/webp" fetchpriority="high">
+
+<!-- Structured data for search engines and AI assistants. Facts come from the App Store listing; no ratings or reviews are claimed. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://lucy-holm.github.io/lumuse-site/#website",
+      "url": "https://lucy-holm.github.io/lumuse-site/",
+      "name": "Lumuse",
+      "description": "Official landing page for Lumuse: Music Visualizer, an iPhone and iPad app.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://lucy-holm.github.io/lumuse-site/#developer" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lucy-holm.github.io/lumuse-site/#webpage",
+      "url": "https://lucy-holm.github.io/lumuse-site/",
+      "name": "Lumuse: Music Visualizer for iPhone & iPad",
+      "description": "Lumuse is a music visualizer app for iPhone and iPad. It turns any music you play into real-time shader art. Free to start, no account, no ads.",
+      "isPartOf": { "@id": "https://lucy-holm.github.io/lumuse-site/#website" },
+      "about": { "@id": "https://lucy-holm.github.io/lumuse-site/#app" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://lucy-holm.github.io/lumuse-site/assets/og.jpg", "width": 1200, "height": 630 },
+      "inLanguage": "en",
+      "dateModified": "2026-11-27"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lucy-holm.github.io/lumuse-site/#developer",
+      "name": "Thomas Henry Gorham Holmes",
+      "description": "Developer and App Store seller of Lumuse: Music Visualizer.",
+      "url": "https://apps.apple.com/us/developer/thomas-henry-gorham-holmes/id1678431972"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://lucy-holm.github.io/lumuse-site/#app",
+      "name": "Lumuse: Music Visualizer",
+      "alternateName": "Lumuse",
+      "description": "Lumuse is a music visualizer for iPhone, iPhone Duo and iPad. It draws real-time shader art on your device's GPU and moves it with the sound around you: pick a look, press play, and watch every beat find its colour. It listens to the music already playing on your device, so there is nothing to sign in to.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "iOS, iPadOS",
+      "requirements": "Requires iOS 27.2 or later",
+      "inLanguage": "en",
+      "contentRating": "4+",
+      "isAccessibleForFree": true,
+      "url": "https://lucy-holm.github.io/lumuse-site/",
+      "sameAs": "https://apps.apple.com/us/app/lumuse-music-visualizer/id6827294547",
+      "downloadUrl": "https://apps.apple.com/us/app/lumuse-music-visualizer/id6827294547",
+      "installUrl": "https://apps.apple.com/us/app/lumuse-music-visualizer/id6827294547",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/8a/8e/b18a8e0b-deb9-4763-b21e-8d406989a1f8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "screenshot": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/03/16/ed0316c9-a940-556e-cfd7-6975bff059af/01-hero.png/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/61/d1/7c61d11b-7a45-197d-b66f-af92c7af9bf8/04-library.png/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/8d/10/788d10bb-a83d-1c56-4b49-25f2f79dd36a/05-tv.png/392x696bb.jpg"
+      ],
+      "featureList": [
+        "Reacts to music through the microphone, another app's audio, or imported files",
+        "Real-time shader art drawn on the device GPU",
+        "Works with music from Spotify, Apple Music, YouTube Music and more, with no sign-in",
+        "Mirror to an Apple TV or AirPlay TV, or output over HDMI, with the phone as a remote",
+        "Record in portrait, square or widescreen at 720p or 1080p, HEVC or H.264",
+        "Built-in looks including Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp",
+        "Link stickers for promoting music on top of the visualizer",
+        "Lumuse Pro (optional subscription): import GLSL and Shadertoy shaders, Apple Intelligence shader help, iCloud sync, camera cutout, 4K recording and TV output"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://apps.apple.com/us/app/lumuse-music-visualizer/id6827294547" },
+      "author": { "@id": "https://lucy-holm.github.io/lumuse-site/#developer" },
+      "publisher": { "@id": "https://lucy-holm.github.io/lumuse-site/#developer" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lucy-holm.github.io/lumuse-site/#faq",
+      "isPartOf": { "@id": "https://lucy-holm.github.io/lumuse-site/#webpage" },
+      "mainEntity": [
+        { "@type": "Question", "name": "What is Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse: Music Visualizer is an app for iPhone, iPhone Duo and iPad that turns the music you play into living light. It draws real-time shader art on your device's GPU and moves it with the sound around you." } },
+        { "@type": "Question", "name": "Is Lumuse free?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is free to start, with no account and no ads. Lumuse Pro is an optional auto-renewing subscription that adds shader import, Apple Intelligence shader help, iCloud sync, the camera cutout, and 4K recording and TV output. On the US App Store it is $1.99 per month or $19.99 per year; prices vary by country." } },
+        { "@type": "Question", "name": "Does Lumuse work with Spotify, Apple Music and YouTube Music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lumuse does not connect to any music service, so there is nothing to sign in to. It listens, so it reacts to Spotify, Apple Music, YouTube Music and more playing on your device. Some apps protect their audio and iOS keeps it from other apps; for those, switch to the Mic source." } },
+        { "@type": "Question", "name": "What does Lumuse need to run?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is for iPhone, iPhone Duo and iPad and requires iOS 27.2 or later." } },
+        { "@type": "Question", "name": "Can I show Lumuse on a TV?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture." } },
+        { "@type": "Question", "name": "Can I record and share what Lumuse draws?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Record in portrait, square or widescreen at 720p or 1080p (4K with Lumuse Pro), in HEVC or H.264, then share it from the app." } },
+        { "@type": "Question", "name": "Which visualizer looks are built into Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse includes original presets made for the app, such as Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp. Flick left or right to step through them, or let auto-change crossfade between them." } },
+        { "@type": "Question", "name": "Who makes Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is published on the App Store by Thomas Henry Gorham Holmes." } }
+      ]
+    }
+  ]
+}
+</script>
 
 <style>
 /* Jost (SIL OFL 1.1), the same family as the App Store creative. Subset, weights 300 to 500. */
@@ -129,19 +223,28 @@ h1 span { margin-right: -.16em; }
 .badge-link img { width: 240px; height: 80px; } /* 3 : 1 */
 .fine { margin: 6px 0 0; font-size: .92rem; color: var(--mist); }
 
-.phone { position: relative; margin-top: 22px; width: min(300px, 76vw); }
+.phone { position: relative; margin-top: 26px; --w: min(290px, 74vw); width: var(--w); display: grid; justify-items: center; }
 .phone::before { /* one soft bloom in the "listen" family hue */
-  content: ""; position: absolute; inset: 8% -22% 12%; z-index: 0; border-radius: 50%;
+  content: ""; position: absolute; inset: 4% -30% 14%; z-index: 0; border-radius: 50%;
   background: radial-gradient(closest-side, rgba(139,92,255,.38), rgba(255,63,191,.14) 60%, transparent 100%);
   filter: blur(26px);
 }
-.phone img {
-  position: relative; z-index: 1; width: 100%; aspect-ratio: 560 / 1109; mix-blend-mode: screen;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 5%, #000 86%, transparent);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 5%, #000 86%, transparent);
-  mask-composite: intersect;
+/* Dark matte device frame drawn in code, hairline rim, no drop shadow (brand kit). */
+.device {
+  position: relative; z-index: 1; width: var(--w);
+  padding: calc(var(--w) * .028); border-radius: calc(var(--w) * .165); background: var(--carbon);
+  box-shadow: 0 0 0 1px var(--hairline), inset 0 0 0 1px rgba(243,239,230,.07);
 }
+.device video {
+  display: block; width: 100%; height: auto; aspect-ratio: 540 / 1174; object-fit: cover; background: #000;
+  border-radius: calc(var(--w) * .137);
+}
+.motion {
+  position: relative; z-index: 1; margin-top: 14px; background: none; border: 0; padding: 8px 12px; cursor: pointer;
+  font: 500 .74rem/1 var(--font); letter-spacing: .22em; text-transform: uppercase; color: var(--mist);
+}
+.motion:hover { color: var(--ivory); }
+body.paused .eq i { animation-play-state: paused; }
 
 /* Spectrum lines: thin champagne verticals, decorative */
 .eq {
@@ -191,6 +294,13 @@ h2 { margin: 18px 0 14px; font-size: clamp(2.3rem, 9vw, 3.4rem); line-height: 1.
   -webkit-mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%);
   mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%); opacity: .8; }
 
+/* ---------- FAQ ---------- */
+.faq-list { margin: 0; padding: 0; display: grid; border-top: 1px solid var(--hairline); }
+.faq-list > div { padding: 26px 4px; border-bottom: 1px solid var(--hairline); }
+.faq-list dt { margin: 0; font-size: 1.4rem; line-height: 1.25; font-weight: 400; }
+.faq-list dd { margin: 8px 0 0; color: var(--mist); font-size: 1.05rem; max-width: 62ch; }
+.faq-list dd a { color: var(--champagne); text-underline-offset: 4px; }
+
 /* ---------- Final CTA ---------- */
 .cta { text-align: center; overflow: hidden; }
 .cta::before {
@@ -214,7 +324,8 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
   body { font-size: 20px; }
   .hero { padding-top: 64px; }
   .hero-grid { grid-template-columns: 1.05fr .95fr; align-items: center; gap: 0 40px; min-height: 740px; padding-bottom: 90px; }
-  .phone { margin-top: 0; width: min(380px, 100%); justify-self: center; }
+  .phone { margin-top: 0; --w: min(340px, 100%); justify-self: center; }
+  .faq-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
   .badge-link img { width: 270px; height: 90px; }
   .feature-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
   .look-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
@@ -251,9 +362,28 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
       <p class="fine">Free to start. No account. No ads.</p>
     </div>
     <div class="phone">
-      <img src="assets/phone-hero.webp" width="560" height="1109" fetchpriority="high"
-           alt="Lumuse on an iPhone showing Kaleido Bloom, a symmetrical pink kaleidoscope of glowing lines reacting to a song">
+      <div class="device">
+        <video id="hero-video" width="540" height="1174" autoplay muted loop playsinline preload="auto"
+               poster="assets/hero-poster.webp" aria-label="Screen recording of Lumuse: a pink kaleidoscope fades into an Oscilloscope waveform, then a Pulse Tunnel, as the music plays">
+          <source src="assets/hero-loop.mp4" type="video/mp4">
+        </video>
+      </div>
+      <button class="motion" id="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
     </div>
+    <script>
+    (function () {
+      var v = document.getElementById("hero-video"), b = document.getElementById("motion-toggle");
+      function set(paused) {
+        document.body.classList.toggle("paused", paused);
+        b.setAttribute("aria-pressed", String(paused));
+        b.textContent = paused ? "Play motion" : "Pause motion";
+        if (paused) { v.pause(); } else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      }
+      b.addEventListener("click", function () { set(!document.body.classList.contains("paused")); });
+      var saveData = navigator.connection && navigator.connection.saveData;
+      if (saveData || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) { v.removeAttribute("autoplay"); set(true); }
+    })();
+    </script>
   </div>
 </header>
 
@@ -325,6 +455,48 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
           <div class="art art-warp" role="img" aria-label="Starfield Warp: streaks of white light rushing out from a glowing pink centre"></div>
           <figcaption>Starfield Warp</figcaption></figure></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <p class="eyebrow"><span>Questions</span></p>
+      <h2 id="faq-h">questions, answered.</h2>
+      <p class="lede">The short version of what Lumuse is, what it costs and what it works with.</p>
+      <dl class="faq-list">
+        <div>
+          <dt>What is Lumuse?</dt>
+          <dd>Lumuse: Music Visualizer is an app for iPhone, iPhone Duo and iPad that turns the music you play into living light. It draws real-time shader art on your device's GPU and moves it with the sound around you.</dd>
+        </div>
+        <div>
+          <dt>Is Lumuse free?</dt>
+          <dd>Lumuse is free to start, with no account and no ads. Lumuse Pro is an optional auto-renewing subscription that adds shader import, Apple Intelligence shader help, iCloud sync, the camera cutout, and 4K recording and TV output. On the US App Store it is $1.99 per month or $19.99 per year; prices vary by country.</dd>
+        </div>
+        <div>
+          <dt>Does Lumuse work with Spotify, Apple Music and YouTube Music?</dt>
+          <dd>Yes. Lumuse does not connect to any music service, so there is nothing to sign in to. It listens, so it reacts to Spotify, Apple Music, YouTube Music and more playing on your device. Some apps protect their audio and iOS keeps it from other apps; for those, switch to the Mic source.</dd>
+        </div>
+        <div>
+          <dt>What does Lumuse need to run?</dt>
+          <dd>An iPhone, iPhone Duo or iPad running iOS 27.2 or later.</dd>
+        </div>
+        <div>
+          <dt>Can I show Lumuse on a TV?</dt>
+          <dd>Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture.</dd>
+        </div>
+        <div>
+          <dt>Can I record and share what Lumuse draws?</dt>
+          <dd>Yes. Record in portrait, square or widescreen at 720p or 1080p (4K with Lumuse Pro), in HEVC or H.264, then share it from the app.</dd>
+        </div>
+        <div>
+          <dt>Which visualizer looks are built into Lumuse?</dt>
+          <dd>Original presets made for the app, such as Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp. Flick left or right to step through them, or let auto-change crossfade between them.</dd>
+        </div>
+        <div>
+          <dt>Who makes Lumuse?</dt>
+          <dd>Lumuse is published on the App Store by Thomas Henry Gorham Holmes. Read the <a href="https://github.com/tommy-holmes/Privacy-Statments/blob/main/lumuse-privacy.md" rel="noopener">app's privacy policy</a>.</dd>
+        </div>
+      </dl>
     </div>
   </section>
 
