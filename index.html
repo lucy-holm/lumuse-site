@@ -138,6 +138,7 @@ document.addEventListener("DOMContentLoaded", function () {
         { "@type": "Question", "name": "Does Lumuse work with Spotify, Apple Music and YouTube Music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lumuse does not connect to any music service, so there is nothing to sign in to. It listens, so it reacts to Spotify, Apple Music, YouTube Music and more playing on your device. Some apps protect their audio and iOS keeps it from other apps; for those, switch to the Mic source." } },
         { "@type": "Question", "name": "What does Lumuse need to run?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is for iPhone, iPhone Duo and iPad and requires iOS 27.2 or later." } },
         { "@type": "Question", "name": "Can I show Lumuse on a TV?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture." } },
+        { "@type": "Question", "name": "Can I use Lumuse to promote my music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Drop a link card onto your visualizer for a track on Spotify, Apple Music or YouTube Music, a YouTube video, SoundCloud, Bandcamp, an App Store listing or any web page. Each card uses the page's own title and artwork, with a call to action like \"Listen on Spotify\". Cards show in your recordings and on the TV, and you can record in portrait, square or widescreen to share. Link stickers and recording are part of the free app." } },
         { "@type": "Question", "name": "Can I import Shadertoy shaders into Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Lumuse Pro. Paste code, open files, or browse the web. Lumuse reads GLSL fragment shaders, including multipass shaders in the Shadertoy format, and translates them to Metal on your device. Each keeps its author's name. Please respect each shader's licence. Lumuse is not affiliated with or endorsed by Shadertoy." } },
         { "@type": "Question", "name": "Can I put myself in front of the visuals?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Lumuse Pro. Turn on the camera and Lumuse cuts you out on your device and places you in front of the shader. The picture stays on your device unless you record." } },
         { "@type": "Question", "name": "Can I record and share what Lumuse draws?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Record in portrait, square or widescreen at 720p or 1080p (4K with Lumuse Pro), in HEVC or H.264, then share it from the app." } },
@@ -203,7 +204,7 @@ a { color: inherit; }
   -webkit-mask-image: radial-gradient(circle at 50% 56%, #000 0, transparent 70%);
   mask-image: radial-gradient(circle at 50% 56%, #000 0, transparent 70%);
 }
-.hero-grid { display: grid; gap: 0; justify-items: center; text-align: center; position: relative; z-index: 1; }
+.hero-grid { display: grid; gap: 0; justify-items: center; text-align: center; position: relative; z-index: 1; padding-bottom: 96px; }
 .hero-copy { display: grid; justify-items: center; }
 .brand-icon { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 0 0 1px rgba(243,239,230,.14); }
 h1 {
@@ -284,17 +285,17 @@ h2 { margin: 18px 0 14px; font-size: clamp(2.3rem, 9vw, 3.4rem); line-height: 1.
   background: linear-gradient(to top, rgba(0,0,0,.92), rgba(0,0,0,.55) 55%, transparent);
 }
 
-/* CSS-only looks (no screenshots were supplied for these two). Art colours from the brand kit. */
-.art-scope { background: radial-gradient(120% 90% at 50% 50%, #301285, #0b052b 62%, #000 100%); }
-.art-scope svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.art-scope path { fill: none; stroke-linecap: round; filter: drop-shadow(0 0 4px var(--cyan)) drop-shadow(0 0 10px var(--violet)); }
-.art-scope::before { content: ""; position: absolute; inset: 0;
-  background: linear-gradient(rgba(47,231,255,.09) 1px, transparent 1px) 0 0 / 100% 25%, linear-gradient(90deg, rgba(47,231,255,.09) 1px, transparent 1px) 0 0 / 25% 100%; }
-.art-warp { background: radial-gradient(closest-side at 50% 50%, #fff, rgba(255,63,191,.55) 8%, rgba(139,92,255,.25) 28%, #000 70%); }
-.art-warp::before { content: ""; position: absolute; inset: -20%;
-  background: repeating-conic-gradient(from 3deg at 50% 50%, rgba(255,255,255,.9) 0 .6deg, transparent .6deg 7deg);
-  -webkit-mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%);
-  mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%); opacity: .8; }
+/* ---------- Share (creators) ---------- */
+.social-rows { display: grid; gap: 72px; }
+.social-row { display: grid; gap: 28px; justify-items: center; text-align: center; }
+.social-row .device { --w: min(250px, 66vw); }
+.social-copy { max-width: 46ch; }
+.social-copy h3 { margin: 0 0 10px; font-size: clamp(1.8rem, 6.5vw, 2.4rem); line-height: 1.12; font-weight: 300; letter-spacing: -.005em; }
+.social-copy p { margin: 0; color: var(--mist); font-size: 1.08rem; }
+.chips { list-style: none; margin: 20px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chips li { padding: 6px 13px 5px; border: 1px solid var(--hairline); border-radius: 999px; color: var(--ivory); font-size: .9rem; letter-spacing: .02em; }
+.social-hook { margin: 64px auto 0; max-width: 56ch; text-align: center; color: var(--mist); font-size: 1.05rem; }
+.social-hook a { color: var(--champagne); text-underline-offset: 4px; }
 
 /* ---------- Show (TV) ---------- */
 .eyebrow span:not(.chip) { margin-right: -.22em; }
@@ -359,6 +360,11 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
   .faq-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
   .badge-link img { width: 270px; height: 90px; }
   .feature-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
+  .social-rows { gap: 96px; }
+  .social-row { grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; text-align: left; justify-items: center; }
+  .social-row .device { --w: min(300px, 100%); }
+  .social-row:nth-child(even) .device { order: 2; }
+  .chips { justify-content: flex-start; }
   .show-body { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
   .show-body .feature-list { grid-template-columns: 1fr; }
   .pro-grid { grid-template-columns: repeat(3, 1fr); gap: 40px; align-items: start; }
@@ -439,16 +445,50 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
           <p>Real-time visuals drawn on your device's GPU. Tune the reaction from Subtle to Intense.</p>
         </li>
         <li class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></svg>
-          <h3>put your music in the picture.</h3>
-          <p>Drop a link card for a track, video or web page onto your visualizer. Cards show in recordings and on the TV.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+          <h3>ask siri for a look.</h3>
+          <p>Siri and Shortcuts can shuffle or open a look by name.</p>
         </li>
         <li class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
-          <h3>record and share.</h3>
-          <p>Capture in portrait, square or widescreen at 720p or 1080p, then share it from the app.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+          <h3>write your own light.</h3>
+          <p>A full shader editor, with errors that point to the exact line. The picture keeps running until your new version works.</p>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <section class="share" id="share" aria-labelledby="share-h">
+    <div class="wrap">
+      <p class="eyebrow"><span>Share</span></p>
+      <h2 id="share-h">made to be posted.</h2>
+      <p class="lede">Lumuse is a creative tool as much as a visualizer. Record your music as video, and put a link to it right on the picture. Both are in the free app.</p>
+      <div class="social-rows">
+        <div class="social-row">
+          <div class="device">
+            <img src="assets/screen-record.webp" width="440" height="957" loading="lazy" decoding="async"
+                 alt="Lumuse recording the Starfield Warp look, with a red stop button showing a 00:03 timer">
+          </div>
+          <div class="social-copy">
+            <h3>record it. share it.</h3>
+            <p>Record in portrait, square or widescreen, at 720p or 1080p, in HEVC or H.264. Share it straight from the app, ready for your next post. 4K recording is part of Lumuse Pro.</p>
+          </div>
+        </div>
+        <div class="social-row">
+          <div class="device">
+            <img src="assets/screen-stickers.webp" width="440" height="957" loading="lazy" decoding="async"
+                 alt="Three link cards floating over an Oscilloscope visualizer: a Midnight Signal card, an Apple Music card with a Listen on Apple Music button, and an App Store card">
+          </div>
+          <div class="social-copy">
+            <h3>promote your music with link stickers.</h3>
+            <p>Drop a link card onto your visualizer. Each card uses the page's own title and artwork, with a call to action like &ldquo;Listen on Spotify&rdquo;. Drag, pinch and twist it into place. Cards show in your recordings and on the TV.</p>
+            <ul class="chips" aria-label="Link cards work with">
+              <li>Spotify</li><li>Apple Music</li><li>YouTube Music</li><li>YouTube</li><li>SoundCloud</li><li>Bandcamp</li><li>App Store</li><li>Any web page</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="social-hook">Recording and link stickers are free. <a href="#pro">See what Lumuse Pro adds</a>: put yourself in the shot with the camera cutout, import shaders from Shadertoy, and record in 4K.</p>
     </div>
   </section>
 
@@ -510,23 +550,17 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
         <li class="look"><figure>
           <img src="assets/look-feedback-trails.webp" width="400" height="400" loading="lazy" decoding="async" alt="Feedback Trails: a neon rainbow loop of light trails around a glowing star">
           <figcaption>Feedback Trails</figcaption></figure></li>
-        <!-- TODO: replace the two CSS-drawn tiles below with real captures (no screenshots were available) -->
         <li class="look"><figure>
-          <div class="art art-scope" role="img" aria-label="Oscilloscope: a glowing cyan and magenta waveform on a faint grid">
-            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M0 50 C10 20 20 20 30 50 S50 80 60 50 S80 20 100 50" stroke="#2fe7ff" stroke-width="1.4"/>
-              <path d="M0 50 C12 70 22 70 32 50 S52 30 64 50 S84 70 100 50" stroke="#ff3fbf" stroke-width=".9" opacity=".75"/>
-            </svg>
-          </div>
+          <img src="assets/look-oscilloscope.webp" width="400" height="400" loading="lazy" decoding="async" alt="Oscilloscope: a glowing magenta ring of light on a dark teal scan-line screen">
           <figcaption>Oscilloscope</figcaption></figure></li>
         <li class="look"><figure>
-          <div class="art art-warp" role="img" aria-label="Starfield Warp: streaks of white light rushing out from a glowing pink centre"></div>
+          <img src="assets/look-starfield-warp.webp" width="400" height="400" loading="lazy" decoding="async" alt="Starfield Warp: white stars streaking out from a glowing centre on deep indigo">
           <figcaption>Starfield Warp</figcaption></figure></li>
       </ul>
     </div>
   </section>
 
-  <section class="pro-section" aria-labelledby="pro-h">
+  <section class="pro-section" id="pro" aria-labelledby="pro-h">
     <div class="wrap">
       <p class="eyebrow"><span>Create</span><span class="chip">Lumuse Pro</span></p>
       <h2 id="pro-h">make it yours.</h2>
@@ -594,6 +628,10 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
         <div>
           <dt>Can I show Lumuse on a TV?</dt>
           <dd>Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture.</dd>
+        </div>
+        <div>
+          <dt>Can I use Lumuse to promote my music?</dt>
+          <dd>Yes. Drop a link card onto your visualizer for a track on Spotify, Apple Music or YouTube Music, a YouTube video, SoundCloud, Bandcamp, an App Store listing or any web page. Each card uses the page's own title and artwork, with a call to action like &ldquo;Listen on Spotify&rdquo;. Cards show in your recordings and on the TV, and you can record in portrait, square or widescreen to share. Link stickers and recording are part of the free app.</dd>
         </div>
         <div>
           <dt>Can I import Shadertoy shaders into Lumuse?</dt>

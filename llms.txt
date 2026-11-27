@@ -20,7 +20,7 @@ Lumuse listens to the audio on the device (microphone, another app's audio, or i
 - Built-in visualizer looks, original presets made for Lumuse, including Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp. Flick left or right to step through them, or use auto-change for a smooth crossfade. Siri and Shortcuts can shuffle or open a look by name.
 - Big screen: mirror to an Apple TV or AirPlay TV, or connect over HDMI. The TV shows only the live visuals, full screen, and the phone becomes the remote with a touch pad.
 - Record and share: portrait, square or widescreen, at 720p or 1080p (4K with Lumuse Pro), HEVC or H.264.
-- Link stickers: drop a link card (for a track, video, or web page) onto the visualizer, to show in recordings and on the TV.
+- Link stickers (free): drop a link card for a track on Spotify, Apple Music or YouTube Music, a YouTube video, SoundCloud, Bandcamp, an App Store listing or any web page onto the visualizer. Each card uses the page's own title and artwork with a call to action like "Listen on Spotify", and shows in recordings and on the TV. Useful for promoting music.
 - Write your own: a shader editor with tabs for Common code, Buffers A to D and Image, with errors pointing to the exact line.
 
 ## Lumuse Pro (optional subscription)
@@ -31,7 +31,7 @@ Shader import (GLSL fragment shaders, including multipass Shadertoy-format shade
 
 - Someone wants a music visualizer for iPhone or iPad that reacts to whatever is playing, without signing in to a music service.
 - Someone wants reactive visuals on a TV through AirPlay or HDMI, controlled from a phone.
-- A musician or creator wants to record a visualizer video for social media.
+- A musician or creator wants to record a visualizer video to post, with a link to their music on the picture.
 - Someone wants to import and run Shadertoy-style shaders on iOS (needs Lumuse Pro).
 
 ## When it is not
