@@ -138,6 +138,8 @@ document.addEventListener("DOMContentLoaded", function () {
         { "@type": "Question", "name": "Does Lumuse work with Spotify, Apple Music and YouTube Music?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lumuse does not connect to any music service, so there is nothing to sign in to. It listens, so it reacts to Spotify, Apple Music, YouTube Music and more playing on your device. Some apps protect their audio and iOS keeps it from other apps; for those, switch to the Mic source." } },
         { "@type": "Question", "name": "What does Lumuse need to run?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is for iPhone, iPhone Duo and iPad and requires iOS 27.2 or later." } },
         { "@type": "Question", "name": "Can I show Lumuse on a TV?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture." } },
+        { "@type": "Question", "name": "Can I import Shadertoy shaders into Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Lumuse Pro. Paste code, open files, or browse the web. Lumuse reads GLSL fragment shaders, including multipass shaders in the Shadertoy format, and translates them to Metal on your device. Each keeps its author's name. Please respect each shader's licence. Lumuse is not affiliated with or endorsed by Shadertoy." } },
+        { "@type": "Question", "name": "Can I put myself in front of the visuals?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Lumuse Pro. Turn on the camera and Lumuse cuts you out on your device and places you in front of the shader. The picture stays on your device unless you record." } },
         { "@type": "Question", "name": "Can I record and share what Lumuse draws?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Record in portrait, square or widescreen at 720p or 1080p (4K with Lumuse Pro), in HEVC or H.264, then share it from the app." } },
         { "@type": "Question", "name": "Which visualizer looks are built into Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse includes original presets made for the app, such as Kaleido Bloom, Spectrum Bars, Fractal Orbit, Liquid Plasma, Pulse Tunnel, Feedback Trails, Oscilloscope and Starfield Warp. Flick left or right to step through them, or let auto-change crossfade between them." } },
         { "@type": "Question", "name": "Who makes Lumuse?", "acceptedAnswer": { "@type": "Answer", "text": "Lumuse is published on the App Store by Thomas Henry Gorham Holmes." } }
@@ -294,6 +296,35 @@ h2 { margin: 18px 0 14px; font-size: clamp(2.3rem, 9vw, 3.4rem); line-height: 1.
   -webkit-mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%);
   mask-image: radial-gradient(closest-side, transparent 6%, #000 55%, transparent 100%); opacity: .8; }
 
+/* ---------- Show (TV) ---------- */
+.eyebrow span:not(.chip) { margin-right: -.22em; }
+.chip { margin-left: -4px; padding: 5px 10px 4px; border: 1px solid rgba(217,198,160,.6); border-radius: 999px; font-size: .62rem; letter-spacing: .18em; }
+.show { overflow: hidden; }
+.show-body { display: grid; gap: 36px; justify-items: center; }
+.show-img { position: relative; width: min(440px, 100%); }
+.show-img::before { content: ""; position: absolute; inset: 10% -14% 10%; z-index: 0; border-radius: 50%; filter: blur(30px);
+  background: radial-gradient(closest-side, rgba(47,231,255,.22), rgba(139,92,255,.12) 60%, transparent 100%); }
+.show-img img { position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 760 / 1313; mix-blend-mode: screen;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent), linear-gradient(to bottom, transparent, #000 4%, #000 90%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent), linear-gradient(to bottom, transparent, #000 4%, #000 90%, transparent);
+  mask-composite: intersect; }
+.show-body .feature-list { width: 100%; }
+.show-note { margin: 18px 4px 0; color: var(--mist); font-size: .95rem; }
+
+/* ---------- Pro ---------- */
+.pro-grid { display: grid; gap: 56px; justify-items: center; }
+.pro { display: grid; justify-items: center; text-align: center; max-width: 360px; }
+.pro .device { --w: min(230px, 62vw); }
+.device img { display: block; width: 100%; height: auto; aspect-ratio: 440 / 957; object-fit: cover; background: #000; border-radius: calc(var(--w) * .137); }
+.pro-visual { --w: min(230px, 62vw); position: relative; width: var(--w); aspect-ratio: 1 / 2.109; padding: 0; border-radius: calc(var(--w) * .165); overflow: hidden;
+  background: radial-gradient(70% 40% at 50% 62%, rgba(255,63,191,.30), rgba(139,92,255,.16) 55%, transparent 100%), repeating-radial-gradient(circle at 50% 62%, rgba(243,239,230,.10) 0 1px, transparent 1px 16px), var(--carbon);
+  box-shadow: 0 0 0 1px var(--hairline), inset 0 0 0 1px rgba(243,239,230,.07); }
+.pro-visual svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pro h3 { margin: 26px 0 8px; font-size: 1.5rem; line-height: 1.2; font-weight: 400; }
+.pro p { margin: 0; color: var(--mist); font-size: 1.02rem; }
+.pro-note { margin: 56px auto 0; max-width: 62ch; text-align: center; color: var(--mist); font-size: .95rem; }
+
 /* ---------- FAQ ---------- */
 .faq-list { margin: 0; padding: 0; display: grid; border-top: 1px solid var(--hairline); }
 .faq-list > div { padding: 26px 4px; border-bottom: 1px solid var(--hairline); }
@@ -328,6 +359,9 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
   .faq-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
   .badge-link img { width: 270px; height: 90px; }
   .feature-list { grid-template-columns: repeat(2, 1fr); column-gap: 56px; }
+  .show-body { grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+  .show-body .feature-list { grid-template-columns: 1fr; }
+  .pro-grid { grid-template-columns: repeat(3, 1fr); gap: 40px; align-items: start; }
   .look-grid { grid-template-columns: repeat(4, 1fr); gap: 16px; }
   section { padding: 120px 0; }
 }
@@ -405,9 +439,9 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
           <p>Real-time visuals drawn on your device's GPU. Tune the reaction from Subtle to Intense.</p>
         </li>
         <li class="feature">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-          <h3>put it on the big screen.</h3>
-          <p>Mirror to an Apple TV or AirPlay TV, or plug in with HDMI. Your phone becomes the remote.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></svg>
+          <h3>put your music in the picture.</h3>
+          <p>Drop a link card for a track, video or web page onto your visualizer. Cards show in recordings and on the TV.</p>
         </li>
         <li class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
@@ -415,6 +449,40 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
           <p>Capture in portrait, square or widescreen at 720p or 1080p, then share it from the app.</p>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <section class="show" aria-labelledby="show-h">
+    <div class="wrap">
+      <p class="eyebrow"><span>Show</span></p>
+      <h2 id="show-h">put it on the big screen.</h2>
+      <p class="lede">Mirror Lumuse to your TV and your phone becomes the remote.</p>
+      <div class="show-body">
+        <div class="show-img">
+          <img src="assets/show-tv-remote.webp" width="760" height="1313" loading="lazy" decoding="async"
+               alt="A TV filling with the Pulse Tunnel look, in pink rings and teal spokes, while an iPhone below shows the Lumuse remote: Playing on TV at 1080p, a live preview, previous, shuffle and next buttons, and Library, Record and Restart">
+        </div>
+        <div>
+          <ul class="feature-list">
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-1"/><path d="M12 14l5 6H7z"/></svg>
+              <h3>mirror to any AirPlay TV.</h3>
+              <p>Send Lumuse to an Apple TV or AirPlay TV, or plug in with HDMI.</p>
+            </li>
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+              <h3>only the live picture.</h3>
+              <p>The TV shows just the shader, full screen.</p>
+            </li>
+            <li class="feature">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><circle cx="12" cy="13" r="2.4"/><path d="M10.5 6h3"/></svg>
+              <h3>your phone is the remote.</h3>
+              <p>A touch pad lets you play with the picture on the big screen.</p>
+            </li>
+          </ul>
+          <p class="show-note">4K TV output is part of Lumuse Pro.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -458,6 +526,49 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
     </div>
   </section>
 
+  <section class="pro-section" aria-labelledby="pro-h">
+    <div class="wrap">
+      <p class="eyebrow"><span>Create</span><span class="chip">Lumuse Pro</span></p>
+      <h2 id="pro-h">make it yours.</h2>
+      <p class="lede">Lumuse is free to start. Lumuse Pro is an optional subscription that adds these.</p>
+      <div class="pro-grid">
+        <article class="pro">
+          <div class="pro-visual" aria-hidden="true">
+            <svg viewBox="0 0 540 1174" preserveAspectRatio="xMidYMid slice">
+              <g fill="none" stroke="#d9c6a0" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3 11" opacity=".9">
+                <circle cx="270" cy="500" r="92"/>
+                <path d="M96 880c8-150 82-232 174-232s166 82 174 232"/>
+              </g>
+              <g fill="none" stroke="#f3efe6" stroke-width="1.4" opacity=".35">
+                <circle cx="270" cy="500" r="104"/>
+                <path d="M84 880c8-162 88-248 186-248s178 86 186 248"/>
+              </g>
+            </svg>
+          </div>
+          <h3>put yourself in the picture.</h3>
+          <p>Turn on the camera and Lumuse cuts you out on your device and places you in front of the visuals. The picture stays on your device unless you record.</p>
+        </article>
+        <article class="pro">
+          <div class="device shot">
+            <img src="assets/screen-import.webp" width="440" height="957" loading="lazy" decoding="async"
+                 alt="Lumuse's Paste Code screen with a shader pasted in as code, and Cancel and Import buttons">
+          </div>
+          <h3>bring in shaders you love.</h3>
+          <p>Paste code, open files, or browse the web. Lumuse reads GLSL fragment shaders, including multipass shaders in the Shadertoy format, and translates them to Metal on your device. Each keeps its author's name.</p>
+        </article>
+        <article class="pro">
+          <div class="device shot">
+            <img src="assets/screen-ai.webp" width="440" height="957" loading="lazy" decoding="async"
+                 alt="Lumuse's Apple Intelligence screen reporting that a shader compiles now, with what changed and Discard and Accept buttons">
+          </div>
+          <h3>fix it with Apple Intelligence.</h3>
+          <p>On supported devices, Fix with Apple Intelligence suggests the smallest change that makes a broken shader compile. Nothing is applied until you tap Accept.</p>
+        </article>
+      </div>
+      <p class="pro-note">Lumuse Pro also adds iCloud sync, and 4K recording and TV output. It is an auto-renewing subscription billed through the App Store. Please respect each shader's licence. Lumuse is not affiliated with or endorsed by Shadertoy.</p>
+    </div>
+  </section>
+
   <section class="faq" aria-labelledby="faq-h">
     <div class="wrap">
       <p class="eyebrow"><span>Questions</span></p>
@@ -483,6 +594,14 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
         <div>
           <dt>Can I show Lumuse on a TV?</dt>
           <dd>Yes. Mirror to an Apple TV or AirPlay TV, or plug in with HDMI, and the TV shows only the live visuals, full screen. Your phone becomes the remote, with a touch pad to play with the picture.</dd>
+        </div>
+        <div>
+          <dt>Can I import Shadertoy shaders into Lumuse?</dt>
+          <dd>Yes, with Lumuse Pro. Paste code, open files, or browse the web. Lumuse reads GLSL fragment shaders, including multipass shaders in the Shadertoy format, and translates them to Metal on your device. Each keeps its author's name. Please respect each shader's licence. Lumuse is not affiliated with or endorsed by Shadertoy.</dd>
+        </div>
+        <div>
+          <dt>Can I put myself in front of the visuals?</dt>
+          <dd>Yes, with Lumuse Pro. Turn on the camera and Lumuse cuts you out on your device and places you in front of the shader. The picture stays on your device unless you record.</dd>
         </div>
         <div>
           <dt>Can I record and share what Lumuse draws?</dt>
@@ -520,7 +639,7 @@ footer p { margin: 0 auto 8px; max-width: 70ch; text-align: center; }
       <span>Contact <a class="email" data-contact href="mailto:tomholmes1996@gmail.com">tomholmes1996@gmail.com</a></span>
     </div>
     <p>Apple, the Apple logo, iPhone, iPad, AirPlay, Apple TV and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
-    <p>Spotify, Apple Music, YouTube Music and other product names are trademarks of their respective owners. Lumuse is not affiliated with or endorsed by them.</p>
+    <p>Spotify, Apple Music, YouTube Music and other product names are trademarks of their respective owners. Lumuse is not affiliated with or endorsed by them or by Shadertoy.</p>
     <p>&copy; 2026 Lumuse</p>
   </div>
 </footer>
